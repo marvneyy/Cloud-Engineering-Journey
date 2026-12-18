@@ -99,6 +99,12 @@ I'm learning Cloud Engineering through a hands-on, portfolio-driven roadmap. Thi
 - [Day 29](Linux-Mastery/Day-029.md)
 - [Day 30](Linux-Mastery/Day-030.md)
 - [Day 31](Linux-Mastery/Day-031.md)
+- [Day 32](Linux-Mastery/Day-032.md)
+- [Day 33](Linux-Mastery/Day-033.md)
+- [Day 34](Linux-Mastery/Day-034.md)
+- [Day 35](Linux-Mastery/Day-035.md)
+- [Day 36](Linux-Mastery/Day-036.md)
+- [Day 37](Linux-Mastery/Day-037.md)
 
   </details>
 
